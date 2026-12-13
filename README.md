@@ -16,6 +16,7 @@ provenance, license, and conversion notes.
 
 | App | Format | What it does | Upstream | License |
 |---|---|---|---|---|
+| [Isekai Indexer](apps/isekai-indexer/) | Hybrid + Python CLI | Offline isekai anime catalogue synced from AniList (1,018 worlds, bookmarks, themes) | — (native, formerly Monofile's bundled sample) | MIT (this repo) |
 | [ASCII Art Paint](apps/ascii-art-paint/) | HTML | ASCII-graphics editor + image-to-text converter | [Kirilllive/ASCII_Art_Paint](https://github.com/Kirilllive/ASCII_Art_Paint) | MIT |
 | [mypass Password Generator](apps/password-generator/) | HTML | Strong password generator (`crypto.getRandomValues`) | [ramazancetinkaya/password-generator](https://github.com/ramazancetinkaya/password-generator) | MIT |
 | [Mccabe Complexity Checker](apps/mccabe/) | Python CLI | McCabe cyclomatic complexity per function | [PyCQA/mccabe](https://github.com/PyCQA/mccabe) | Expat (MIT) |
@@ -42,7 +43,10 @@ MIT under the root `LICENSE`.
 
 A candidate belongs here when **all** of these hold:
 
-- One file total (one `.html` or one `.py`), no build step.
+- One file total (one `.html` or one `.py`), no build step. Exception:
+  a paired hybrid UI + CLI edition sharing one app id and schema
+  (see [Isekai Indexer](apps/isekai-indexer/)) — installing either
+  file upgrades the other in place.
 - License permits redistribution and is recorded per folder (MIT or
   MIT-equivalent such as Expat; keep the upstream `LICENSE`).
 - Runtime dependencies: HTML = inline CSS/JS only (no CDN scripts,
